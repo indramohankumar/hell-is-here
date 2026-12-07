@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/indramohankumar/hell-is-here/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/indramohankumar/hell-is-here/tree/master/0134-gas-station) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/indramohankumar/hell-is-here/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0198-house-robber](https://github.com/indramohankumar/hell-is-here/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/indramohankumar/hell-is-here/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/indramohankumar/hell-is-here/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/indramohankumar/hell-is-here/tree/master/0216-combination-sum-iii) |
@@ -315,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/indramohankumar/hell-is-here/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/indramohankumar/hell-is-here/tree/master/0053-maximum-subarray) |
+| [0198-house-robber](https://github.com/indramohankumar/hell-is-here/tree/master/0198-house-robber) |
 | [0542-01-matrix](https://github.com/indramohankumar/hell-is-here/tree/master/0542-01-matrix) |
 | [0823-binary-trees-with-factors](https://github.com/indramohankumar/hell-is-here/tree/master/0823-binary-trees-with-factors) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/indramohankumar/hell-is-here/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
